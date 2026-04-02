@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Frontend
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/*.local
+**/tsconfig.tsbuildinfo
+
+# Backend (Python)
+**/__pycache__/
+**/*.py[cod]
+**/$py.class
+**/.env
+**/.venv/
+venv/
+ENV/
+env/
+**/.pytest_cache/
+**/*.log
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+**/hailuo.db
+
+# Project specific
+**/uploads/
+任务.md
+**/海螺API文档/
